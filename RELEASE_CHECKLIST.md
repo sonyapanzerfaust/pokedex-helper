@@ -4,9 +4,12 @@
 - [x] Record MIT for original application code, CC0 for original artwork and separate upstream notices.
 - [ ] Review the exact source tarball and its .files.txt manifest. Use a fresh repository made from the reviewed archive. The earlier private Git history contains previously tracked sprite assets and a research archive.
 - [ ] Review the ZIP, SHA-256, bundled notices and clean first-run behavior. The release source list excludes ROMs, BIOS, SAVs, personal backups, browser profiles, emulator binaries, diagnostic logs, downloaded research, local tools and old sprite sheets.
-- [ ] Run a real in-game save and resume in both managed emulators, verify the profile chosen and observe Platinum registration.
-- [ ] Test trade and Pal Park behavior on the intended hardware or emulator setup. Record any limitations in the release notes.
-- [ ] Approve the final version, binaries, source and release notes before creating a public remote or uploading files.
+- [x] In-game saves, resuming play, and Platinum registration: working per maintainer confirmation.
+- [x] Trades and Pal Park: working per maintainer confirmation in their setup.
+- [x] Portable auto-update: working per maintainer confirmation.
+- [x] Version 1.2.2 approved and published with Windows and Linux portable builds.
+
+These are project status notes, not a platform-by-platform test report. Recheck the relevant items when changing save handling, emulator integration, or packaging.
 
 ## Asset inventory
 
